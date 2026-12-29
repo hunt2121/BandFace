@@ -12,4 +12,4 @@ BandFace installs, browses and creates watch faces for the Xiaomi Smart Band 10 
 - Languages: English (default), Ukrainian, Russian.
 - No accounts, no analytics.
 
-**[Privacy Policy](PRIVACY.md)** · Source code and documentation: [hunt2121/iosmiface](https://github.com/hunt2121/iosmiface)
+**[Privacy Policy](PRIVACY.md)**
