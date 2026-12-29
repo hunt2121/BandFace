@@ -9,7 +9,7 @@ BandFace installs, browses and creates watch faces for the Xiaomi Smart Band 10 
 - Watch face store with previews; some faces are paid (Apple In-App Purchase).
 - Editor: create and edit watch faces on the iPhone.
 - Install a face file (`.bin`, `.face`, `.zip`) in one tap.
-- Languages: English (default), Ukrainian, Russian.
+- 17 languages: English (default), Ukrainian, Russian, Japanese, French, German, Polish, Simplified Chinese, Spanish, Brazilian Portuguese, Italian, Turkish, Korean, Vietnamese, Indonesian, Czech, Arabic.
 - No accounts, no analytics.
 
 **[Privacy Policy](PRIVACY.md)**
